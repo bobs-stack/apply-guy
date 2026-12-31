@@ -38,13 +38,15 @@ Read all of them. Then:
 1. Ask which resume is the default to tailor from.
 2. Build a combined fact list of jobs, dates, numbers, tools, and degrees.
 3. List every conflict between versions (different dates, titles, or numbers) and ask which is right. Do not pick one yourself.
-4. Point out gaps worth filling, such as strong bullets with no number. Ask about the best three to five only.
+4. Ask for the official job title at each employer, as HR would list it, if the resume title looks like a title plus a description.
+5. Point out any break of three months or more between jobs and ask what to say if a form asks. Do not comment on it.
+6. Point out gaps worth filling, such as strong bullets with no number. Ask about the best three to five only.
 
 ## 3. Contact and job limits
 
 - Name as it should appear, email, phone, city and state
-- Mailing address, if they want forms filled with it (optional)
-- LinkedIn, portfolio, or website
+- Mailing address: street, city, state, and zip code. Always ask, because many forms require it. Offer three choices: save it, ask me each time, or leave it blank unless a form requires it.
+- LinkedIn, portfolio, or website (record "none" if they have none)
 - Target roles and industries
 - Salary floor, and what to enter when a form wants one number
 - Remote, hybrid, and on-site limits, including the longest commute
@@ -57,7 +59,8 @@ Read all of them. Then:
 - Need visa sponsorship now or later?
 - Any non-compete or similar agreement?
 - Current or former government employee? Relatives who are government officials?
-- Active security clearance or professional licenses?
+- Active security clearance? If expired, the level and date.
+- Professional licenses and certifications, with issuer and date or expiration
 - Text message updates from employers: yes or no?
 - Background check or drug screen consent: answer for them, or leave it each time?
 - Languages and level
@@ -81,6 +84,7 @@ Offer sensible defaults and ask only what they want to change:
 - Anything to always keep
 - Words or phrases they dislike
 - Skills that are working knowledge only, so you never oversell them
+- Skills or tools never to claim
 - Degree and title wording that must stay exact
 
 ## 7. Write the files

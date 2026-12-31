@@ -34,6 +34,10 @@ Lessons from real application runs. Sites change, so trust what is on the page o
 
 - A second application to the same company from the same email can be merged or blocked. Tell the user before filling one in.
 
+## CATS
+
+- Attaching the resume can overwrite fields you already filled, including putting the name in capitals. Reread and correct every field after the upload.
+
 ## SuccessFactors
 
 - An old profile can remain after a new resume is uploaded. Open the stored profile and compare its jobs and dates with the resume.
