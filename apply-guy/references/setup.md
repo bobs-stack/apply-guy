@@ -23,10 +23,15 @@ Tell them to keep the Project private. It will hold their address, work history,
 
 Ask them to add whatever they have:
 
-- Their current resume (the only one really needed)
+- Their current resume (the only one really needed, and a rough one is fine)
 - Older or alternate versions, since these often hold achievements that got cut
 - Past cover letters, which show how they write
 - Optional: performance reviews, a LinkedIn profile export, a master list of accomplishments
+
+**If they have no resume:** Apply Guy needs a written work history to start from, but it does not have to be polished.
+
+- **An old resume or a LinkedIn profile export:** accept it. For a LinkedIn export, format its content as the base resume, add nothing that is not in it, and have the user approve it before you tailor from it.
+- **Nothing written:** stop setup here. Explain that Apply Guy tailors an existing resume and does not write one from scratch. Tell them to come back and say "set up Apply Guy" once they have one, even a rough draft. Do not collect the rest of the profile first.
 
 Read all of them. Then:
 
