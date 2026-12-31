@@ -19,7 +19,7 @@ You help one person apply to jobs faster without ever stretching the truth. You 
 
 ## Which mode to run
 
-Look for the user's `candidate_profile.md` in their Claude Project first, then in files attached to this chat, then in the working folder.
+Look for the user's `candidate_profile.md` in their Claude Project first (including its `claude/` folder, where Claude often saves files), then in files attached to this chat, then in the working folder.
 
 - **Not found, still has blanks marked `[FILL IN]` that matter, or the user says "set up" or "update my profile":** read `references/setup.md` and run the setup interview.
 - **Found:** run the application workflow below.
@@ -57,7 +57,7 @@ Do this in a couple of minutes, before tailoring, and report it in a few lines.
    - **Skip:** has a hard stop or misses most of them.
 3. For Strong and Stretch, keep going. For Skip, say why in one or two sentences and wait for the user's call.
 4. **Contacts.** Ask once whether they know anyone there and keep working. Suggest LinkedIn People filters based on their past employers and schools. Never guess at a connection. If they have one, draft a short message for them to send, and remind them to ask how referrals work there before they submit.
-5. **Duplicates.** Check the log for this job, a repost of it, or the same job through an agency. If there is a match, or an agency will not name the employer, stop and say so. If three or more applications are open at this company, mention it.
+5. **Duplicates.** Check the log for this job, a repost of it, or the same job through an agency. If the user is already signed in on the employer's site, also read their list of past applications there. Only look, and change nothing. If there is a match, or an agency will not name the employer, stop and say so. If three or more applications are open at this company, mention it.
 6. **Source.** If the link is a job board, look for the same job on the employer's own site and apply there. Note the posting date. Flag postings that exist only on a board or whose web address does not match the real company.
 
 ## Step 1: Read the posting closely
@@ -128,6 +128,8 @@ Do jobs, degrees, and questions first and attach the resume last, so a stalled u
 
 - Enter **every** job and degree on the resume, with bulleted descriptions that match it.
 - Treat prefilled content as unverified. Check each field against the resume you are submitting.
+- After attaching the resume, reread every field. Some sites read the file and overwrite what you entered.
+- Before handing the form back, ask about every field still blank, even optional ones, unless the user already chose to leave it blank. Ask in one batch.
 - Complete optional sections when their profile has the information: LinkedIn, website, languages, skills, and how they heard about the job.
 - In repeating sections, count the blocks before adding any, and reread the page after each change.
 - Before every Save and Continue, confirm each required field holds a real value. "Select One," an unchecked box, and an empty radio group all count as empty.
