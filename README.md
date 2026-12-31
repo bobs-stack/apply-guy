@@ -25,7 +25,7 @@ So I built Apply Guy for my own job search, then took out my personal details so
 
 - A paid Claude plan (Claude in Chrome requires one)
 - Google Chrome on a computer, with the [Claude in Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome) extension
-- Your resume
+- Your resume (a rough one is fine, but Apply Guy won't write one from scratch)
 
 ## Set it up
 
