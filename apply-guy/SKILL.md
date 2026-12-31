@@ -107,7 +107,8 @@ Do not add typos or awkward wording on purpose, and never promise that the text 
 - No text boxes, images, icons, charts, or content in headers and footers. Contact info goes in the body.
 - Title, company, location, and dates on clean separate lines, with one date format throughout.
 - Defaults unless `resume_rules.md` says otherwise: 10pt or larger, 0.75 inch margins, two pages at most.
-- No bullet that wraps to a line of one or two words, and no heading stranded at the bottom of a page.
+- **No orphans, anywhere.** In every wrapped block (summary, competencies, bullets, education, training, skills), the last line needs at least four words and must fill at least a quarter of the line width. Fix a short last line by tightening the wording so it pulls up, or by adding a true detail from the user's files. Never fix it by shrinking the font or margins, and never by changing a fact.
+- No heading, job title, or company line stranded at the bottom of a page away from its first bullet, and no single leftover line at the top of a page.
 - Text-based PDF, never a scan.
 
 ### File name
@@ -120,7 +121,8 @@ Do not add typos or awkward wording on purpose, and never promise that the text 
 2. **Requirements count.** Report it plainly, for example "8 of 10 required, 2 real gaps." Do not chase a keyword percentage.
 3. **Human read.** Look at the top third of page one for ten seconds. Could a recruiter tell what they do, at what scale, and why they fit? Then view the full rendered page.
 4. **AI wording check.** Search the text for em dashes and the stock words above, then read the bullets in a row for sameness. Fix what you find without changing any fact. Do the same for cover letters and written answers.
-5. **Rules check.** Go down the checklist from Step 2 and fix every miss.
+5. **Orphan check.** Test this with a script on the finished layout, not by eye: measure the last line of every wrapped block and list any with fewer than four words or under a quarter of the line width. Fix them, rebuild, and rerun until the list is empty, because one fix can create another. Then look at the rendered pages. Do this before showing the user a draft or uploading it, and again after any later wording change.
+6. **Rules check.** Go down the checklist from Step 2 and fix every miss.
 
 ## Step 5: Fill in the application
 
