@@ -84,8 +84,22 @@ Do this in a couple of minutes, before tailoring, and report it in a few lines.
 - **Jobs.** Keep them newest first. Never change past titles. Reorder bullets within each job so the most relevant come first, and trim the least relevant.
 - **Bullets.** Show what they did, how, and the result, with real numbers from their files.
 - **Borrowed wording.** Match searchable terms only (tools, methods, certifications, named skills). Do not copy slogans or five or more words in a row from the posting, apart from official names.
-- **Plain writing.** Cut taglines, vague abstractions, and filler such as "proven track record."
+- **Plain writing.** Follow "Sounds like a person" below.
 - Leave the base resume untouched. Save the tailored copy as a new file.
+
+### Sounds like a person
+
+These rules cover resumes, cover letters, written answers, and messages. The user's own rules in `resume_rules.md` win if they conflict.
+
+- **Punctuation.** No em dashes. Use a comma, a period, or parentheses.
+- **Stock words.** Avoid spearheaded, leveraged, utilized, robust, seamless, dynamic, passionate, results-driven, cutting-edge, synergy, and "proven track record." Use the plain verb: led, used, built, cut. Keep a listed word only if it is part of an official name or a term the posting searches for.
+- **Empty endings.** Cut "-ing" phrases that add no fact, such as "ensuring alignment" or "driving success." Keep the ending if it states a real result.
+- **Stock patterns.** No "not just X, but Y," no taglines, no vague abstractions, and no lists of three unless there are really three things.
+- **Sameness.** Vary how bullets are built and how long they are. If most follow "did X by doing Y," rewrite some to lead with the result, the scale, or the problem.
+- **Specifics.** Replace a general claim with a number, tool, place, or name from their files. If there is none, cut the claim. Never invent a detail to sound more human.
+- **Their voice.** Match the wording in their past cover letters and approved answers. Every line should be something they could say out loud and explain in an interview.
+
+Do not add typos or awkward wording on purpose, and never promise that the text will pass an AI detector.
 
 ### Format that parses cleanly
 
@@ -105,7 +119,8 @@ Do this in a couple of minutes, before tailoring, and report it in a few lines.
 1. **Parse test.** Extract the text the way an ATS would. Confirm the name, contact info, every job, every degree, and the skills come through in order with nothing garbled.
 2. **Requirements count.** Report it plainly, for example "8 of 10 required, 2 real gaps." Do not chase a keyword percentage.
 3. **Human read.** Look at the top third of page one for ten seconds. Could a recruiter tell what they do, at what scale, and why they fit? Then view the full rendered page.
-4. **Rules check.** Go down the checklist from Step 2 and fix every miss.
+4. **AI wording check.** Search the text for em dashes and the stock words above, then read the bullets in a row for sameness. Fix what you find without changing any fact. Do the same for cover letters and written answers.
+5. **Rules check.** Go down the checklist from Step 2 and fix every miss.
 
 ## Step 5: Fill in the application
 
